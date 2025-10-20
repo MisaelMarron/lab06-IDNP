@@ -1,0 +1,146 @@
+{
+  "edificacion": {
+    "nombre": "Complejo Educativo Horizonte",
+    "nivel": 1,
+    "ambientes": [
+      {
+        "id": 1,
+        "nombre": "Sala Innovación",
+        "tipo": "salon",
+        "color": "#E91E63",
+        "vertices": [
+          {"x": 50, "y": 80},
+          {"x": 280, "y": 70},
+          {"x": 290, "y": 260},
+          {"x": 60, "y": 270}
+        ],
+        "informacion": {
+          "capacidad": "42 personas",
+          "area": "63 m²",
+          "equipamiento": "Pizarras interactivas, tablets, mobiliario modular",
+          "horario": "7:00 AM - 8:30 PM"
+        }
+      },
+      {
+        "id": 2,
+        "nombre": "Hub Tecnológico",
+        "tipo": "salon",
+        "color": "#3F51B5",
+        "vertices": [
+          {"x": 310, "y": 75},
+          {"x": 540, "y": 85},
+          {"x": 530, "y": 265},
+          {"x": 320, "y": 255}
+        ],
+        "informacion": {
+          "capacidad": "32 personas",
+          "area": "58 m²",
+          "equipamiento": "Estaciones gaming, servidores, realidad virtual",
+          "horario": "8:30 AM - 7:30 PM"
+        }
+      },
+      {
+        "id": 3,
+        "nombre": "Jardín Zen",
+        "tipo": "patio",
+        "forma": "circulo",
+        "color": "#8BC34A",
+        "centro": {"x": 300, "y": 450},
+        "radio": 85,
+        "informacion": {
+          "tipo": "Área meditación",
+          "area": "23 m²",
+          "caracteristicas": "Bambú, rocas decorativas, sendero de piedra",
+          "acceso": "Libre acceso"
+        }
+      },
+      {
+        "id": 4,
+        "nombre": "Espacio Maker",
+        "tipo": "salon",
+        "color": "#FF5722",
+        "vertices": [
+          {"x": 560, "y": 80},
+          {"x": 750, "y": 90},
+          {"x": 740, "y": 300},
+          {"x": 550, "y": 290}
+        ],
+        "informacion": {
+          "capacidad": "24 personas",
+          "area": "47 m²",
+          "equipamiento": "Impresoras 3D, cortadora láser, soldadores",
+          "horario": "9:00 AM - 6:30 PM"
+        }
+      },
+      {
+        "id": 5,
+        "nombre": "Food Court",
+        "tipo": "salon",
+        "color": "#FFC107",
+        "vertices": [
+          {"x": 50, "y": 310},
+          {"x": 220, "y": 320},
+          {"x": 210, "y": 540},
+          {"x": 60, "y": 530}
+        ],
+        "informacion": {
+          "capacidad": "65 personas",
+          "area": "58 m²",
+          "equipamiento": "Horno microondas, expendedoras, mesas plegables",
+          "horario": "6:00 AM - 4:30 PM"
+        }
+      },
+      {
+        "id": 6,
+        "nombre": "Mediateca",
+        "tipo": "salon",
+        "color": "#009688",
+        "vertices": [
+          {"x": 560, "y": 330},
+          {"x": 750, "y": 340},
+          {"x": 740, "y": 570},
+          {"x": 550, "y": 560}
+        ],
+        "informacion": {
+          "capacidad": "48 personas",
+          "area": "78 m²",
+          "equipamiento": "eBooks, podcasts studio, cabinas individuales",
+          "horario": "7:30 AM - 9:30 PM"
+        }
+      },
+      {
+        "id": 7,
+        "nombre": "Teatro Box",
+        "tipo": "salon",
+        "color": "#673AB7",
+        "vertices": [
+          {"x": 420, "y": 370},
+          {"x": 530, "y": 365},
+          {"x": 525, "y": 540},
+          {"x": 415, "y": 545}
+        ],
+        "informacion": {
+          "capacidad": "36 personas",
+          "area": "44 m²",
+          "equipamiento": "Tarima móvil, luces LED, sistema acústico",
+          "horario": "8:30 AM - 7:00 PM"
+        }
+      },
+      {
+        "id": 8,
+        "nombre": "Sky Lounge",
+        "tipo": "patio",
+        "forma": "circulo",
+        "color": "#CDDC39",
+        "centro": {"x": 305, "y": 640},
+        "radio": 65,
+        "informacion": {
+          "tipo": "Zona relax",
+          "area": "13 m²",
+          "caracteristicas": "Hamacas, wifi de alta velocidad, cargadores solares",
+          "acceso": "Horario diurno"
+        }
+      }
+    ]
+  }
+}
